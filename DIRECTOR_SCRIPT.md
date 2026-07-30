@@ -37,6 +37,36 @@
 - The color palette (terracotta, cream, walnut, brass) and lighting (warm, golden-hour) remain consistent throughout.
 
 ## Notes
-- All scenes use the same warm, inviting aesthetic with consistent lighting and color grading.
-- The camera movement is smooth and cinematic, designed to feel like a single continuous flight through the cafe.
-- The final section (hero-product/CTA) is intentionally static to allow clear visibility of text and branding.
+|- All scenes use the same warm, inviting aesthetic with consistent lighting and color grading.
+|- The camera movement is smooth and cinematic, designed to feel like a single continuous flight through the cafe.
+|- The final section (hero-product/CTA) is intentionally static to allow clear visibility of text and branding.
+
+## SEO Text Overlay Layer (for web deployment)
+
+### Section 1: Exterior
+- **Text**: "Hermes Test Cafe" (logo, appears as camera approaches)
+- **Animation**: Fade in + slight scale-up as camera enters the doorway
+- **Timing**: Appears at 0.3s into the section, holds until transition
+
+### Section 2: Counter
+- **Text**: "Crafted with care"
+- **Animation**: Slide in from the left (matching camera glide direction)
+- **Timing**: Appears at 0.5s, fades out as camera pulls back
+
+### Section 3: Lounge
+- **Text**: "Cozy corners await"
+- **Animation**: Fade in from bottom, slight parallax with camera arc
+- **Timing**: Appears at 0.4s, holds through the section
+
+### Section 4: Signature Drink
+- **Text**: "Our signature latte with heart art"
+- **Animation**: Typewriter effect (letters appear one by one)
+- **Timing**: Appears at 0.6s, completes as camera lifts
+
+### Section 5: Hero-Product / CTA
+- **Text**: "Warm drinks, cozy corners, crafted with care"
+- **Animation**: Center-aligned, fade in + gentle pulse
+- **Sub-text**: "Come in today" (smaller, below main text)
+- **CTA Button**: "Visit us" (rounded, warm terracotta background)
+- **Animation**: All elements fade in sequentially (main text → sub-text → button)
+- **Timing**: All appear within 1.5s of entering the section, hold until end
